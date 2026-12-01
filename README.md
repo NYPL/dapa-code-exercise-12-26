@@ -12,7 +12,7 @@ You may [fork](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/
 If you do not have a Github account (or wish to keep your account anonymous), feel free to clone the repo, do your work, and
 then send a zip archive:
 ```
-$ git@github.com:NYPL/python-code-exercise.git
+$ git clone git@github.com:NYPL/python-code-exercise.git
 ...
 $ git archive --format=zip
 ```
